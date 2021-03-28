@@ -1,6 +1,11 @@
-###  RevoluteJoin :
+# RevoluteJoin :
+
+***
+
+## Description :
 the revoluteJoin is use to model a simple rotating join in funtion of an angle in radian.
 
+## Create a revoluteJoin : 
 to create a revoluteJoin object you need to specifie at least the rotation axis and the position of the next join relativly to the revolute joint.
 
 You can specify on which axis you want to the joint to rotate between X,Y,Z by passing :
@@ -19,7 +24,7 @@ you can also specifie a limit for the join to do so you only need to pass list c
 
 exemple to specifie a minimum limite of 1  and a maximum limite of 5 you need to pass `[1, 5]`
 
-**exemple :**
+## code exemple :
  
 * create a revoluteJoin rotating on X axis without specifing the limit :
  
