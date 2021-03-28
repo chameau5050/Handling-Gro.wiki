@@ -5,8 +5,8 @@
 provide all basic tool to compute de position of an industrial robot in a 3D vector space
 
 ## class provided : 
-* RevoluteJoin
-* LinearJoin
+* [[RevoluteJoin|RevoluteJoin]]
+* [[LinearJoin|LinearJoin]]
 * JoinSystem
 
 
