@@ -7,7 +7,7 @@ provide all basic tool to compute de position of an industrial robot in a 3D vec
 ## class provided : 
 * [[RevoluteJoin|RevoluteJoin]]
 * [[LinearJoin|LinearJoin]]
-* JoinSystem
+* [[JoinSystem|JoinSystem]]
 
 
 ## code exemple : 
