@@ -2,7 +2,7 @@
 ***
 
 ##  module description : 
-provide all basic tool to compute de position of an industrial robot in a 3D vector space
+provide all basic tool to compute the position of an industrial robot in a 3D vector space
 
 ## class provided : 
 * [[RevoluteJoin|RevoluteJoin]]
@@ -24,6 +24,6 @@ are you can juste create a instance of Joinsystem and pas a list of all join you
 
 `JS = JoinSystem([RevoluteJoin(VectorSpaceAxis.X, np.array([0, 1, 0]))])`
 
-## dependecy
+## dependecy :
 * numpy
 * math
