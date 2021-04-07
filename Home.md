@@ -4,6 +4,6 @@ Welcome to the Handling-Gro wiki!
 * [[CinematicModule|CinematicModule]]
 * [[Comm|Comm]]
 
-
-### Motor Control: Choice of microcontroller
-* [[Motor Control: Choice of microcontroller|Motor Control: Choice of microcontrollere]]
+## Motor Controle
+### Choice of microcontroller
+[Motor Control: Choice of microcontroller](https://github.com/chameau5050/Handling-Gro/wiki/Motor-Control:-Choice-of-microcontroller)
