@@ -1,3 +1,6 @@
+# Motor Control: Choice of microcontroller
+***
+
 You have many choices to control the motor. But, we will show you two different ways to do this:
 ## The first way: Use an Arduino microcontroller, like an Anduino Mega 2560.
 ### advantage:
