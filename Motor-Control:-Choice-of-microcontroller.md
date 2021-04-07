@@ -10,7 +10,7 @@ You have many choices to control the motor. But, we will show you two different 
 ### disadvantage:
 - If you want to use Dynamixel motor, this is not very user friendly. 
 
-#### Go see the section MotorControl(Arduino) for more information.
+#### Go see the section [Motor Control(Arduino)](https://github.com/chameau5050/Handling-Gro/wiki/Motor-Control(Arduino)) for more information.
 
 ## The second way: Use a OperCr microcontroller. 
 ### advantage:
@@ -22,5 +22,5 @@ You have many choices to control the motor. But, we will show you two different 
 - The code is less flexible.
 - More work is required for the user to implement the addition of a new type of engine.
 
-#### Go see the section MotorControl(OpenCr) for more information.
+#### Go see the section [Motor Control(OpenCr)](https://github.com/chameau5050/Handling-Gro/wiki/Motor-Control(OpenCr)) for more information.
 
