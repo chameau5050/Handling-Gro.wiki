@@ -1,6 +1,7 @@
 # UI DOCUMENTATION
 
-# METTRE LA PHOTO ICI
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_UI/Picture_UI_P1.JPG)
 
 This the parameters tab. It contains features to operate the robot manually.
 
@@ -41,8 +42,7 @@ Click the button “ZEROTAGE”. Each joint of the robot should move to the posi
 1.	Move the gripper slider to the desired position. Positioning the slider to the left will open the gripper, while positioning it to the right will close the gripper. The slider makes it possible to open or close the gripper partially.
 2.	Click the button “move gripper”.
 
-
-# METTRE PHOTO ICI
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_UI/Picture_UI_P1.JPG)
 
 This is the load/save tab. It contains features to create and execute a text file to operate the robot automatically.
 
