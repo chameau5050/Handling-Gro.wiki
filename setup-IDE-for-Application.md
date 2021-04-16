@@ -1,7 +1,3 @@
-# setup IDE for Application
-
-***
-
 ## installing IDE : 
 
 the IDE use the developpe the projet is pycharm, you can download pycharm at : https://www.jetbrains.com/pycharm/
