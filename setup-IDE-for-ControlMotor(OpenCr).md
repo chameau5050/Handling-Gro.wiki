@@ -11,7 +11,7 @@ the IDE use the developpe the projet is Arduino IDE, you can download Arduino ID
 2. Select file->preference
 3. In the section 'URL of additional card managers', add this line:
 -https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json
-If you can't copy this line, clic here
+If you can't copy this line, clic [here](https://github.com/chameau5050/Handling-Gro/blob/main/MotorControle/OpenCr_MotorControle/preference_link_file.txt).
 
 ![](https://content.arduino.cc/assets/arduino_logo_1200x630-01.png)
 
