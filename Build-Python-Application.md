@@ -13,20 +13,24 @@ the IDE use the developpe the projet is pycharm, you can download pycharm at : h
 
 1. Open pycharm 
 2. Select file->open
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/OpenProject.png)
 
 3. Select <PATH_TO_YOUR_REPO_FOLDER>\Handling-Gro\Application
 
 4. Clic Ctrl+Alt+S to open the Python Interpreter menu
-(insert image)
 
-5. Create a new virtual environment by on setting add 
-(insert image)
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/OpenInterpreterMenu.png)
+
+5. Create a new virtual environment by on setting add
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/AddInterpreter.png)
 
 6. Select virtualenv Environement of python 3.9 
 
 7. afther creating a new virtualenv Environement you shoud see a yellow baner showing all the requirement in the projet
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/requerementBaner.png)
 
 8. Click on install requirements
 
@@ -36,25 +40,31 @@ the IDE use the developpe the projet is pycharm, you can download pycharm at : h
 ## Run Project
 
 1. Click on Run->Edit Configuration
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/EditConfiguration.png)
+
 
 2. Click on the + icon 
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/addExecutionConfig.png)
 
 3. Select Python
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/selectPythonConfig.png)
+
 
 4. Select Script path  <PATH_TO_YOUR_REPO_FOLDER>\Handling-Gro\Application\main.py
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/selectMain.png)
 
 5. Repeat step 1-2
 
 6. Select Python test->pytest
-(insert image)
+
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/SelectPytest.png)
 
 7. Select Script path <PATH_TO_YOUR_REPO_FOLDER>\Handling-Gro\Application\test\test_main.py
-(insert image)
 
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_Application/selectTestMain.png)
 
-
-
+8. run test_main, if all test pass you are ready to start coding
