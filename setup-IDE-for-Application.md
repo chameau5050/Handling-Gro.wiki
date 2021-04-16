@@ -1,4 +1,4 @@
-# Build Application
+# setup IDE for Application
 
 ***
 
