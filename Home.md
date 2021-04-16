@@ -11,5 +11,10 @@ Welcome to the Handling-Gro wiki!
 ### Choice of microcontroller
 [Motor Control: Choice of microcontroller](https://github.com/chameau5050/Handling-Gro/wiki/Motor-Control:-Choice-of-microcontroller)
 
+## User Interface : 
+* [[setup IDE |setup IDE UI]]
+* [[documentation|UI documentation]]
+
+
 ## External documentation
 All the external documentation for the microcontrollers and motors used is available [here](https://github.com/chameau5050/Handling-Gro/wiki/Documentation-externe).
