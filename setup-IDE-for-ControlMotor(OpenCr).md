@@ -13,7 +13,7 @@ the IDE use the developpe the projet is Arduino IDE, you can download Arduino ID
 -https://raw.githubusercontent.com/ROBOTIS-GIT/OpenCR/master/arduino/opencr_release/package_opencr_index.json
 If you can't copy this line, clic [here](https://github.com/chameau5050/Handling-Gro/blob/main/MotorControle/OpenCr_MotorControle/preference_link_file.txt).
 
-![](https://content.arduino.cc/assets/arduino_logo_1200x630-01.png)
+![](https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_picture_wiki/Picture_set_preference_for_OpenCr.JPG)
 
 4. Press the ok button at the bottom of your screen to save your change.
 
