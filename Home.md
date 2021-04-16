@@ -1,5 +1,8 @@
 Welcome to the Handling-Gro wiki!
 
+## Application :
+* [[setup IDE|setup IDE for Application]] 
+
 ### implemented module : 
 * [[CinematicModule|CinematicModule]]
 * [[Comm|Comm]]
