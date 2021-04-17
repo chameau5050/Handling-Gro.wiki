@@ -5,6 +5,10 @@ Welcome to the Handling-Gro wiki!
 * [[cad|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical]]
 * [[guide of assembly|https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_mecanical/Assembly%20manual.pdf]]
 
+
+***
+
+
 ## Application :
 * [[setup IDE|setup IDE for Application]] 
 
@@ -12,13 +16,25 @@ Welcome to the Handling-Gro wiki!
 * [[CinematicModule|CinematicModule]]
 * [[Comm|Comm]]
 
+
+
+***
+
 ## Motor Controle
 ### Choice of microcontroller
 [Motor Control: Choice of microcontroller](https://github.com/chameau5050/Handling-Gro/wiki/Motor-Control:-Choice-of-microcontroller)
 
+
+***
+
+
 ## User Interface : 
 * [[setup IDE |setup IDE UI]]
 * [[documentation|UI documentation]]
+
+
+
+***
 
 
 ## External documentation
