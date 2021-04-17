@@ -1,7 +1,7 @@
 Welcome to the Handling-Gro wiki!
 
 
-## mecanical
+## Mecanical
 * [[cad|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical]]
 * [[guide of assembly|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical/guide_of_assembly]]
 
