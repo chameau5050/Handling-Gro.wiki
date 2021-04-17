@@ -13,7 +13,7 @@ The documentation of the Dynamixel motors XL340-W250 used in the project is avai
 The documentation of the Dynamixel motors XM430-W350 used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
 
 ## Servomotors
-The documentation of the servomotors used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
+The documentation of the servomotors used in the project is available [here](https://www.amazon.ca/-/fr/Miuzei-num%C3%A9rique-%C3%A9tanche-voiture-contr%C3%B4le/dp/B07MDM1C3M).
 
 ## Stepper motors
-The documentation of the stepper motors used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
+The documentation of the stepper motors used in the project is available [here](https://www.elegoo.com/products/elegoo-uln2003-5v-stepper-motor-uln2003-driver-board).
