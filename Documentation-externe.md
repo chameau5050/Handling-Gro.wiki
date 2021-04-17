@@ -6,8 +6,8 @@ La documentation sur le OpenCR est disponible en [cliquant ici](https://emanual.
 La documentation sur le Arduino Mega 2560 est disponible en [cliquant ici](https://www.robotshop.com/media/files/pdf/arduinomega2560datasheet.pdf).
 
 # Documentation pour les moteurs choisis
-## Moteurs Dynamixel XM340-W350
-La documentation sur les moteurs Dynamixel XM340-W350 utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
+## Moteurs Dynamixel XL340-W250
+La documentation sur les moteurs Dynamixel XL340-W250 utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xl430-w250/).
 
 ## Moteurs Dynamixel XM430-W350
 La documentation sur les moteurs Dynamixel XM430-W350 utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
