@@ -3,14 +3,14 @@ Welcome to the Handling-Gro wiki!
 
 ## Mecanical
 * [[CAD|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical]]
-* [[guide of assembly|https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_mecanical/Assembly%20manual.pdf]]
+* [[Guide of assembly|https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_mecanical/Assembly%20manual.pdf]]
 
 
 ***
 
 
 ## Application :
-* [[setup IDE|setup IDE for Application]] 
+* [[Setup IDE|setup IDE for Application]] 
 
 ### implemented module : 
 * [[CinematicModule|CinematicModule]]
@@ -29,8 +29,8 @@ Welcome to the Handling-Gro wiki!
 
 
 ## User Interface : 
-* [[setup IDE |setup IDE UI]]
-* [[documentation|UI documentation]]
+* [[Setup IDE |setup IDE UI]]
+* [[Documentation|UI documentation]]
 
 
 
