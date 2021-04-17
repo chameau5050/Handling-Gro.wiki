@@ -3,7 +3,7 @@ Welcome to the Handling-Gro wiki!
 
 ## Mecanical
 * [[cad|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical]]
-* [[guide of assembly|https://github.com/chameau5050/Handling-Gro/tree/main/Mechanical/guide_of_assembly]]
+* [[guide of assembly|https://github.com/chameau5050/Handling-Gro/blob/main/Docs/Doc_mecanical/Assembly%20manual.pdf]]
 
 ## Application :
 * [[setup IDE|setup IDE for Application]] 
