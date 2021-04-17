@@ -1,21 +1,19 @@
-# Documentation pour les microcontrôleurs
+# Documentation for the microcontrolers
 ## OpenCR
-La documentation sur le OpenCR est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/parts/controller/opencr10/).
+The documentation of the OpenCR card is available [here](https://emanual.robotis.com/docs/en/parts/controller/opencr10/).
 
 ## Arduino Mega 2560
-La documentation sur le Arduino Mega 2560 est disponible en [cliquant ici](https://www.robotshop.com/media/files/pdf/arduinomega2560datasheet.pdf).
+The documentation of the Arduino Mega 2560 is available [here](https://www.robotshop.com/media/files/pdf/arduinomega2560datasheet.pdf).
 
-# Documentation pour les moteurs choisis
-## Moteurs Dynamixel XL340-W250
-La documentation sur les moteurs Dynamixel XL340-W250 utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xl430-w250/).
+# Documentation for the chosen motors
+## Dynamixel Motor XL340-W250
+The documentation of the Dynamixel motors XL340-W250 used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xl430-w250/).
 
-## Moteurs Dynamixel XM430-W350
-La documentation sur les moteurs Dynamixel XM430-W350 utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
+## Dynamixel Motor XM430-W350
+The documentation of the Dynamixel motors XM430-W350 used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
 
-## Servo moteurs
-La documentation sur les servomoteurs utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
-arranger le lien: il n'est pas a jour
+## Servomotors
+The documentation of the servomotors used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
 
-## Stepper moteurs
-La documentation sur les stepper moteurs utilisés pour le projet est disponible en [cliquant ici](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
-arranger le lien: il n'est pas a jour
+## Stepper motors
+The documentation of the stepper motors used in the project is available [here](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/).
